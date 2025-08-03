@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(0, 255, 208);
+}
+
+#powitanie:hover{
+    background-color: rgb(153, 0, 255);color:rgb(255, 0, 0)
+    font-size 50px;
+    transition: duration 1s;
+}
+.zdjęcia{
+    width: 200px; ;
+}
+s
+#logo:hover{rotate:360000deg;
+transition-duration: 15s;
+
+}
+
+#Nawigacja{
+    width: 100%;
+    background-color: blueviolet;
+    display:flex;
+    justify-content:space-around;
+    font-size: 30px;
+}
+
+#Nawigacja a{
+    color: red;
+    text-decoration: none;
+
+}
